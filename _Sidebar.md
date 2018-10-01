@@ -1,2 +1,2 @@
-[Website](https://discord.club)
+[Website](https://discord.club)\n
 [Discord](https://discord.club/discord)
