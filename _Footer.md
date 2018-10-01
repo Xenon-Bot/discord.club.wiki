@@ -1,1 +1,1 @@
-[Website](https://discord.club)   |   [Discord](https://discord.club/discord)
+Magic Bots | 2018
