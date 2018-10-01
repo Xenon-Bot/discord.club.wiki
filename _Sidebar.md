@@ -1,3 +1,3 @@
 * [Home]()
 * [Embed Generator]()
-..* [Fields]()
+ * [Fields]()
