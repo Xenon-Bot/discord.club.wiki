@@ -3,3 +3,4 @@
   * [Webhooks](https://github.com/Magic-Bots/discord.club/wiki/Webhooks)
   * [Fields](https://github.com/Magic-Bots/discord.club/wiki/Embed-Generator-Fields)
   * [Formatting](https://github.com/Magic-Bots/discord.club/wiki/Formatting)
+  * [Limitations](https://github.com/Magic-Bots/discord.club/wiki/Embed-Limitations)
