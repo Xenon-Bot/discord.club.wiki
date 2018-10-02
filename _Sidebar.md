@@ -4,3 +4,4 @@
   * [Fields](https://github.com/Magic-Bots/discord.club/wiki/Embed-Generator-Fields)
   * [Formatting](https://github.com/Magic-Bots/discord.club/wiki/Formatting)
   * [Limitations](https://github.com/Magic-Bots/discord.club/wiki/Embed-Limitations)
+  * [JSON-Code](https://github.com/Magic-Bots/discord.club/wiki/Embed-JSON-Code)
